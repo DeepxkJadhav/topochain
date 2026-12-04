@@ -40,3 +40,4 @@ Automated and verified development entries.
 - `2026-11-26 11:40:03 +0530`: chore(config): update bootstrap peer topology matrix
 - `2026-12-05 03:17:18 +0530`: fix(rpc): enforce json-rpc request payload size limits
 - `2026-12-05 03:27:18 +0530`: chore(config): update bootstrap peer topology matrix
+- `2026-12-05 03:37:19 +0530`: feat(mempool): implement gas price priority queue ordering
