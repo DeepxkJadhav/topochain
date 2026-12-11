@@ -44,3 +44,4 @@ Automated and verified development entries.
 - `2026-12-05 03:47:19 +0530`: fix(rpc): enforce json-rpc request payload size limits
 - `2026-12-06 02:12:24 +0530`: refactor(crypto): migrate signature verification to curve25519
 - `2026-12-06 02:22:25 +0530`: fix(consensus): verify epoch transitions under network partition
+- `2026-12-12 01:13:33 +0530`: feat(chain): enhance node topology heartbeat validation
