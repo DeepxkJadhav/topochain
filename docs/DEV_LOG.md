@@ -46,3 +46,4 @@ Automated and verified development entries.
 - `2026-12-06 02:22:25 +0530`: fix(consensus): verify epoch transitions under network partition
 - `2026-12-12 01:13:33 +0530`: feat(chain): enhance node topology heartbeat validation
 - `2026-12-13 09:40:12 +0530`: feat(mempool): implement gas price priority queue ordering
+- `2026-12-13 09:50:12 +0530`: test(sim): simulate latency spikes during block propagation
