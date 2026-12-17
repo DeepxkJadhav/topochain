@@ -49,3 +49,4 @@ Automated and verified development entries.
 - `2026-12-13 09:50:12 +0530`: test(sim): simulate latency spikes during block propagation
 - `2026-12-17 11:44:07 +0530`: perf(sync): parallelize peer block signature verification
 - `2026-12-17 12:28:07 +0530`: fix(rpc): enforce json-rpc request payload size limits
+- `2026-12-17 12:20:30 +0530`: chore(config): update bootstrap peer topology matrix
