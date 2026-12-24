@@ -57,3 +57,4 @@ Automated and verified development entries.
 - `2026-12-22 13:27:53 +0530`: fix(consensus): verify epoch transitions under network partition
 - `2026-12-23 09:56:07 +0530`: chore(config): update bootstrap peer topology matrix
 - `2026-12-24 23:20:43 +0530`: chore(config): update bootstrap peer topology matrix
+- `2026-12-24 23:30:44 +0530`: fix(rpc): enforce json-rpc request payload size limits
