@@ -60,3 +60,4 @@ Automated and verified development entries.
 - `2026-12-24 23:30:44 +0530`: fix(rpc): enforce json-rpc request payload size limits
 - `2026-12-24 23:40:44 +0530`: refactor(crypto): migrate signature verification to curve25519
 - `2026-12-24 23:50:44 +0530`: chore(config): update bootstrap peer topology matrix
+- `2026-12-25 00:00:44 +0530`: feat(mempool): implement gas price priority queue ordering
