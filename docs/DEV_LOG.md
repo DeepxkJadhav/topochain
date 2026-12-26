@@ -66,3 +66,4 @@ Automated and verified development entries.
 - `2026-12-26 10:26:06 +0530`: chore(config): update bootstrap peer topology matrix
 - `2026-12-26 11:07:06 +0530`: feat(chain): enhance node topology heartbeat validation
 - `2026-12-26 11:00:50 +0530`: test(sim): simulate latency spikes during block propagation
+- `2026-12-26 11:10:50 +0530`: docs(specs): document ledger checkpoint consensus flow
