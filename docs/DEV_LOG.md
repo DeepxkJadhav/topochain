@@ -73,3 +73,4 @@ Automated and verified development entries.
 - `2026-12-29 09:41:43 +0530`: perf(sync): parallelize peer block signature verification
 - `2026-12-29 09:51:43 +0530`: docs(specs): document ledger checkpoint consensus flow
 - `2026-12-29 10:01:43 +0530`: chore(config): update bootstrap peer topology matrix
+- `2026-12-29 10:11:43 +0530`: fix(rpc): enforce json-rpc request payload size limits
